@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+
+<html class="avatar-landing" lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
+<title>С разбега в Аватара — курс по MetaHuman и Unreal Engine | JCenterS</title>
+<meta content="Собери своего 3D-персонажа по скану головы или готовой модели. Настрой материалы, мимику и волосы. Сделай финальный рендер в Unreal Engine 5." name="description"/>
+<link href="data:," rel="icon"/>
+<link href="./assets/themes/jcenters-clone/css/fancybox.min.css" rel="stylesheet"/>
+<link href="./assets/themes/jcenters-clone/css/style.css" rel="stylesheet"/>
+<link href="./assets/themes/jcenters-clone/css/common.e538fa206d06.css" rel="stylesheet"/>
+<link href="./assets/themes/jcenters-clone/css/cinematic.bf31c302e200.css" rel="stylesheet"/>
+<link href="./assets/themes/jcenters-clone/fonts-20261121/families.css" rel="stylesheet"/>
+  <script type="module" crossorigin src="./assets/index-08rvXENC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DAGpiwd8.css">
+</head>
+<body class="cinematic-page-body avatar-page-body">
+<header class="header js-header">
+<div class="header__top">
+<div class="header__wrapper wrapper">
+<a class="header__logo" href="https://jcenters-courses.ru/" title="Главная">
+<img alt="JCenterS" class="header__logo-img" height="24" loading="lazy" src="./assets/themes/jcenters-clone/images/logo.svg" width="148"/>
+</a>
+<ul class="header__list">
+<li class="header__item">
+<a class="link-icon" href="https://jcenters-courses.ru/courses">
+<span>Все курсы</span>
+<svg class="link-icon__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-1"></use>
+</svg>
+</a>
+</li>
+<li class="header__item">
+<a class="link-icon" href="https://jcenters-courses.ru/free-courses">
+<span>Бесплатно</span>
+<svg class="link-icon__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-2"></use>
+</svg>
+</a>
+</li>
+</ul>
+<button class="header__btn btn-icon" data-form-id="Callback" data-form-location="header" type="button">
+<svg class="btn-icon__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-3"></use>
+</svg>
+<span>Обратный звонок</span>
+</button>
+<button aria-controls="mobile-navigation" aria-expanded="false" class="header__burger burger js-menu-toggler" type="button">
+<span>Меню</span>
+<span class="burger__toggler">
+<svg class="burger__icon burger__icon--1" height="22" width="22">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-8"></use>
+</svg>
+<svg class="burger__icon burger__icon--2" height="22" width="22">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-9"></use>
+</svg>
+</span>
+</button>
+</div>
+</div>
+<div class="header__bottom">
+<div class="header__wrapper wrapper">
+<nav class="header__nav-container" aria-label="Основное меню">
+<ul class="header__nav" id="primary-menu-list">
+<li class="header__nav-item blog-img"><a class="link-icon" href="https://jcenters-courses.ru/blog"><svg class="link-icon__icon" height="18" width="18"><use href="./assets/themes/jcenters-clone/images/icons.svg#icon-4"></use></svg><span>Форум</span></a></li>
+<li class="header__nav-item"><a class="link" href="https://jcenters-courses.ru/about-us">О компании</a></li>
+<li class="header__nav-item"><a class="link" href="https://jcenters-courses.ru/reviews">Отзывы</a></li>
+<li class="header__nav-item"><a class="link" href="https://jcenters-courses.ru/contacts">Контакты</a></li>
+</ul>
+</nav>
+<ul class="header__contacts js-header-contacts">
+<li class="header__contacts-item">
+<a class="link-icon" href="tel:+79994536237"><svg class="link-icon__icon" height="18" width="18"><use href="./assets/themes/jcenters-clone/images/icons.svg#icon-5"></use></svg>
+<span>+7(999)453-62-37</span></a> <button aria-expanded="false" aria-label="Показать адрес электронной почты" class="header__contacts-arrow arrow-icon js-header-contacts-open" type="button">
+<svg class="arrow-icon__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-7"></use>
+</svg>
+</button>
+</li>
+<li class="header__contacts-item header__contacts-item--email"><a class="link-icon" href="mailto:info@jcenters-courses.com"><svg class="link-icon__icon" height="18" width="18"><use href="./assets/themes/jcenters-clone/images/icons.svg#icon-6"></use></svg><span>info@jcenters-courses.com</span></a></li>
+</ul>
+</div>
+</div>
+</header>
+<div aria-hidden="true" class="menu js-menu" id="mobile-navigation" inert="">
+<div class="menu__top wrapper">
+<ul class="menu__list">
+<li class="menu__item">
+<a class="menu__link link-icon-row" href="https://jcenters-courses.ru/courses">
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-1"></use>
+</svg>
+<span>Все курсы</span>
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-10"></use>
+</svg>
+</a>
+</li>
+<li class="menu__item">
+<a class="menu__link link-icon-row" href="https://jcenters-courses.ru/free-courses">
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-2"></use>
+</svg>
+<span>Бесплатно</span>
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-10"></use>
+</svg>
+</a>
+</li>
+</ul>
+<button class="menu__btn btn-icon-row" data-form-id="Callback" data-form-location="header" type="button">
+<svg class="btn-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-3"></use>
+</svg>
+<span>Обратный звонок</span>
+</button>
+<nav aria-label="Основное меню">
+<ul class="menu__list">
+<li class="menu__item">
+<a class="menu__link link-icon-row" href="https://jcenters-courses.ru/blog">
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-4"></use>
+</svg>
+<span>Форум</span>
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-10"></use>
+</svg>
+</a>
+</li>
+<li class="menu__item">
+<a class="menu__link link-icon-row" href="https://jcenters-courses.ru/about-us">
+<span>О компании</span>
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-10"></use>
+</svg>
+</a>
+</li>
+<li class="menu__item">
+<a class="menu__link link-icon-row" href="https://jcenters-courses.ru/reviews">
+<span>Отзывы</span>
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-10"></use>
+</svg>
+</a>
+</li>
+<li class="menu__item">
+<a class="menu__link link-icon-row" href="https://jcenters-courses.ru/contacts">
+<span>Контакты</span>
+<svg class="link-icon-row__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-10"></use>
+</svg>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="menu__bottom">
+<div class="wrapper">
+<ul class="menu__contacts">
+<li class="menu__contacts-item"><a class="link-icon" href="tel:+79994536237"><svg class="link-icon__icon" height="18" width="18"><use href="./assets/themes/jcenters-clone/images/icons.svg#icon-5"></use></svg>
+<span>+7(999)453-62-37</span></a></li>
+<li class="menu__contacts-item"><a class="link-icon" href="mailto:info@jcenters-courses.com"><svg class="link-icon__icon" height="18" width="18"><use href="./assets/themes/jcenters-clone/images/icons.svg#icon-6"></use></svg><span>info@jcenters-courses.com</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+<main class="main">
+<div class="cinematic-page wrapper">
+<section class="head" id="head">
+<div class="head__plane">
+<img alt="" class="avatar-hero-image" fetchpriority="high" height="941" src="./assets/course/art/john-hero.webp" width="1672"/>
+</div>
+<h1 class="head__title">С разбега в <span class="head__title-big">Аватара</span></h1>
+<p class="head__subtitle2">METAHUMAN В UNREAL ENGINE 5</p>
+<div class="head__enrollment">
+<span class="head__enrollment-badge">ОТ СКАНА ДО РЕНДЕРА</span>
+<p class="avatar-hero-description">Собери своего 3D-персонажа по скану головы или готовой модели. Настрой мимику, волосы и одежду, оживи его и сделай финальный рендер.</p></div>
+<ul class="head__btns">
+<li class="head__btns-item">
+<a class="head__default-btn default-btn js-scroll-to" href="#packets">
+<svg class="default-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#package-check" xlink:href="./assets/pages/12.cinematic/icons.svg#package-check"></use>
+</svg>
+<span class="default-btn__text">Записаться на курс</span>
+</a>
+</li>
+<li class="head__btns-item">
+<a class="head__default-btn default-btn default-btn--secondary" data-course-dialog="trailer" href="#showreel">
+<svg class="default-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#play-circle" xlink:href="./assets/pages/12.cinematic/icons.svg#play-circle"></use>
+</svg>
+<span class="default-btn__text">Смотреть трейлер</span>
+</a>
+</li>
+</ul>
+</section>
+<section class="orientation orientation--updates" id="updates-intro">
+<h2 class="orientation__title">Что ты сделаешь на курсе</h2>
+<div class="orientation__cards">
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title"><span class="benefit-card__title-span">Соберёшь своего MetaHuman</span><span class="benefit-card__title-copy">Сними голову с разных ракурсов и преврати фотографии в 3D-скан. Если у тебя уже есть модель, начни с неё.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/outcome-scan.png" width="720"/>
+</picture>
+</div>
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title benefit-card__title--center"><span class="benefit-card__title-span">Доведёшь внешность до крупного плана</span><span class="benefit-card__title-copy">Настрой кожу, глаза и зубы. Сделай причёску, брови и ресницы, которые читаются в кадре.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/outcome-material.png" width="720"/>
+</picture>
+</div>
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title benefit-card__title--center"><span class="benefit-card__title-span">Оживишь персонажа</span><span class="benefit-card__title-copy">Собери мимику, перенеси готовое движение на персонажа и проверь, как одежда ведёт себя в движении.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/outcome-motion.png" width="720"/>
+</picture>
+</div>
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title"><span class="benefit-card__title-span">Сделаешь рендер для портфолио</span><span class="benefit-card__title-copy">Собери сцену в Unreal Engine, поставь свет и камеру. Покажи результат и этапы работы в одном проекте.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/outcome-render.png" width="720"/>
+</picture>
+</div>
+<picture aria-hidden="true" class="orientation__mark">
+<img alt="" class="orientation__mark-img" decoding="async" height="512" loading="lazy" src="./assets/course/art/spray-scan.webp" width="512"/>
+</picture>
+</div>
+</section>
+<section class="about" id="about">
+<div class="about__inner">
+<picture aria-hidden="true" class="about__road js-road is-visible">
+<source media="(max-width: 735.98px)" srcset="./assets/pages/12.cinematic/about-road-lg.svg" type="image/svg+xml"/>
+<source media="(max-width: 1159.98px)" srcset="./assets/pages/12.cinematic/about-road-xl.svg" type="image/svg+xml"/>
+<img alt="" class="about__road-img" height="344" src="./assets/pages/12.cinematic/about-road.svg" width="64"/>
+</picture>
+<div class="avatar-about-intro">
+<h2 class="about__title">О профессии</h2>
+<picture class="avatar-about-art">
+<img alt="Три портрета по примерам персонажей MetaHuman из вводного урока" decoding="async" height="482" loading="lazy" src="./assets/course/art/meta-examples.webp" width="1110"/>
+</picture>
+</div>
+<div class="avatar-about-copy">
+<p class="about__subtitle"><strong>Художник по персонажам</strong> создаёт 3D-героев для игр, анимации, кино и рекламы. Он прорабатывает форму лица и тела, собирает материалы, волосы и одежду, готовит модель к движению и проверяет её в кадре.</p>
+<p class="about__descr">На курсе работаешь с MetaHuman в Unreal Engine. Берёшь свой скан или готовую модель, подгоняешь геометрию и готовую систему управления лицом и телом под своего персонажа.</p>
+</div>
+</div>
+</section>
+<section class="benefits" id="benefits-1">
+<div class="benefits__benefit benefit blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<div class="benefit__base">
+<h3 class="benefit__title">Один проект от начала до конца</h3>
+<p class="benefit__descr">Скан, текстуры и риг сходятся в одном персонаже. На каждом этапе видно, что уже работает и что нужно поправить перед сборкой в Unreal Engine.</p>
+<a class="benefit__arrow-btn arrow-btn js-scroll-to" href="#education">
+                        Процесс обучения
+                            <svg class="arrow-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+</a>
+</div>
+<ol class="avatar-benefit-flow" aria-label="Этапы создания персонажа">
+<li>Скан или 3D-модель</li><li>Сборка MetaHuman</li><li>Рендер в Unreal Engine</li>
+</ol>
+</div>
+<div class="benefits__benefit benefit blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<div class="benefit__base">
+<h3 class="benefit__title">Практика по этапам</h3>
+<p class="benefit__descr">Проверишь мимику и скиннинг одежды, сведёшь материалы головы и тела. В финале поставишь свет и камеру, чтобы показать персонажа крупным планом.</p>
+<a class="benefit__arrow-btn arrow-btn js-scroll-to" href="#study">План обучения
+<svg class="arrow-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+</a>
+</div>
+<ul class="avatar-benefit-stats">
+<li><strong>8</strong> практических заданий</li>
+<li><strong>1</strong> проект в портфолио</li>
+</ul>
+</div>
+</section>
+<section class="education" id="education"><picture aria-hidden="true" class="education__mark">
+<img alt="" class="education__mark-img" decoding="async" height="512" loading="lazy" src="./assets/course/art/spray-groom.webp" width="512"/>
+</picture><picture aria-hidden="true" class="education__x">
+<img alt="" class="education__x-img" decoding="async" height="512" loading="lazy" src="./assets/course/art/spray-topology.webp" width="512"/>
+</picture>
+<div class="education__left">
+<div class="benefit-tag">О курсе</div>
+<h2 class="education__title">На курсе<br/> ты научишься</h2>
+</div>
+<div class="education__right">
+<p class="education__descr">Разберёшь весь пайплайн персонажа: от исходной геометрии до мимики, движения и финального кадра.</p>
+</div>
+<div class="education__bottom">
+<div class="education__bottom-left blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<picture aria-hidden="true" class="education__light">
+<img alt="" class="education__light-img" height="480" loading="lazy" src="./assets/pages/12.cinematic/education-light.svg" width="480"/>
+</picture><div class="education__tab-wrapper">
+<img alt="Трёхмерный скан головы и схема ракурсов съёмки" class="avatar-education-image" decoding="async" height="640" loading="lazy" src="./assets/course/art/skill-scan.webp" width="640"/>
+<img alt="Четырёхугольная сетка на модели головы" class="avatar-education-image" decoding="async" height="640" hidden="" loading="lazy" src="./assets/course/art/skill-mesh.webp" width="640"/>
+<img alt="Детали кожи и глаза персонажа крупным планом" class="avatar-education-image" decoding="async" height="640" hidden="" loading="lazy" src="./assets/course/art/skill-skin.webp" width="640"/>
+<img alt="Персонаж в одежде с контроллерами мимики" class="avatar-education-image" decoding="async" height="640" hidden="" loading="lazy" src="./assets/course/art/skill-rig.webp" width="640"/>
+<img alt="Причёска персонажа с янтарными направляющими волос" class="avatar-education-image" decoding="async" height="640" hidden="" loading="lazy" src="./assets/course/art/skill-groom.webp" width="640"/>
+<img alt="Персонаж в движении с тёплым боковым и холодным контровым светом" class="avatar-education-image" decoding="async" height="640" hidden="" loading="lazy" src="./assets/course/art/skill-render.webp" width="640"/>
+</div>
+</div>
+<div class="education__bottom-right">
+<button aria-expanded="true" class="drop-row js-education-drop is-active" type="button">
+<span class="drop-row__top">Фотограмметрия и скан лица</span>
+<svg class="drop-row__svg" height="24" width="24">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+<span class="drop-row__bottom js-education-hidden" id="skill-1">Подготовишь человека и свет, снимешь голову с разных ракурсов и соберёшь скан в RealityCapture.</span>
+</button>
+<button aria-expanded="false" class="drop-row js-education-drop" type="button">
+<span class="drop-row__top">Сетка и Mesh to MetaHuman</span>
+<svg class="drop-row__svg" height="24" width="24">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+<span class="drop-row__bottom js-education-hidden" id="skill-2">Подгонишь сетку MetaHuman под скан в Wrap, перенесёшь текстуры и подготовишь голову к сборке.</span>
+</button>
+<button aria-expanded="false" class="drop-row js-education-drop" type="button">
+<span class="drop-row__top">Кожа, глаза и зубы</span>
+<svg class="drop-row__svg" height="24" width="24">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+<span class="drop-row__bottom js-education-hidden" id="skill-3">Соберёшь карты Base Color, Normal, Cavity и Roughness. Согласуешь текстуры головы и тела, настроишь материалы в Unreal Engine.</span>
+</button>
+<button aria-expanded="false" class="drop-row js-education-drop" type="button">
+<span class="drop-row__top">Риг лица и одежда</span>
+<svg class="drop-row__svg" height="24" width="24">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+<span class="drop-row__bottom js-education-hidden" id="skill-4">Сделаешь корректирующие блендшейпы в Maya и проверишь мимику. Привяжешь одежду к скелету и исправишь деформации.</span>
+</button>
+<button aria-expanded="false" class="drop-row js-education-drop" type="button">
+<span class="drop-row__top">Волосы, брови и ресницы</span>
+<svg class="drop-row__svg" height="24" width="24">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+<span class="drop-row__bottom js-education-hidden" id="skill-5">Соберёшь причёску по референсам в XGen. Экспортируешь грум, настроишь материал волос и симуляцию в Unreal Engine.</span>
+</button>
+<button aria-expanded="false" class="drop-row js-education-drop" type="button">
+<span class="drop-row__top">Движение, свет и рендер</span>
+<svg class="drop-row__svg" height="24" width="24">
+<use href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right" xlink:href="./assets/pages/12.cinematic/icons.svg#arrow-narrow-right"></use>
+</svg>
+<span class="drop-row__bottom js-education-hidden" id="skill-6">Перенесёшь готовое движение на персонажа, попробуешь симуляцию одежды и соберёшь кадр со светом и камерой в Sequencer.</span>
+</button>
+</div>
+</div>
+</section>
+<section class="intro avatar-work-preview" id="works-3d" style="margin-top: 60px;">
+<div class="intro__card blur js-blur">
+<picture aria-hidden="true" class="intro__bg">
+<img alt="" class="intro__bg-img" decoding="async" height="740" loading="lazy" src="./assets/course/art/showcase.webp" width="1420"/>
+</picture>
+<div class="blur__circle js-blur-circle"></div>
+<a aria-haspopup="dialog" aria-label="Увеличить изображение «MetaHuman крупным планом»" class="intro__inner" data-course-dialog="gallery" href="./assets/course/art/showcase.webp">
+<span class="benefit-tag">Демонстрация</span>
+<h2 class="intro__title">MetaHuman крупным планом</h2>
+<span class="intro__play play">
+<span class="play__circle-1"></span>
+<span class="play__circle-2"></span>
+<span class="play__light-1"></span>
+<span class="play__light-2"></span>
+<span class="play__btn">
+<svg aria-hidden="true" class="play__svg" height="20" viewBox="0 0 24 24" width="20">
+<path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>
+</span>
+</span>
+</a>
+</div>
+</section>
+<section aria-labelledby="student-results-title" class="intro student-results" id="student-results">
+<div class="student-results__copy">
+<span class="benefit-tag">Итог курса</span>
+<h2 class="intro__title" id="student-results-title">Что показать в портфолио</h2>
+<p>Покажи, как менялся персонаж: исходный скан или модель, сетка, материалы, мимика и финальный кадр.</p>
+<p>Для проекта можно собрать портретный рендер, короткую анимацию и несколько кадров процесса с одного ракурса.</p></div>
+<div class="student-results__art avatar-portfolio-art">
+<img alt="Этапы сборки из урока по Wrap: исходная модель, сетка головы и развёртка" decoding="async" height="432" loading="lazy" src="./assets/course/art/portfolio.webp" width="1300"/>
+</div>
+<div class="student-results__links">
+<h3 class="student-results__cases-title">Что собрать для проекта</h3>
+<ul class="avatar-result-list">
+<li>Исходник и подготовленная сетка</li><li>Текстуры, волосы и одежда</li>
+<li>Крупный план в Unreal Engine</li><li>Тест мимики или короткая анимация</li>
+</ul></div>
+</section>
+<section class="ways" id="ways">
+<h2 class="ways__title">Два способа собрать<br/> своего MetaHuman</h2>
+<div class="ways__top">
+<a aria-label="Посмотреть иллюстрацию фотограмметрии" class="ways__top-left" data-course-dialog="scan" href="./assets/course/art/route-scan.webp">
+<picture>
+<img alt="" class="ways__img" decoding="async" height="640" loading="lazy" src="./assets/course/art/route-scan.webp" width="960"/>
+</picture>
+<span class="ways__play ways__play--1 play">
+<span class="play__circle-1"></span>
+<span class="play__circle-2"></span>
+<span class="play__light-1"></span>
+<span class="play__light-2"></span>
+<span class="play__btn">
+<svg class="play__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#play" xlink:href="./assets/pages/12.cinematic/icons.svg#play"></use>
+</svg>
+</span>
+</span>
+</a>
+<div class="ways__top-right">
+<h3 class="ways__subtitle">Цифровой двойник по скану</h3>
+<p class="ways__descr">Сними лицо с разных ракурсов и собери 3D-скан. В Wrap подгони сетку MetaHuman под геометрию головы и перенеси исходные текстуры.</p>
+<p class="ways__descr">Так можно сохранить сходство с человеком и дальше работать с его мимикой, внешностью и одеждой.</p>
+</div>
+</div>
+<div class="ways__bottom">
+<div class="ways__bottom-left">
+<h3 class="ways__subtitle">MetaHuman из готовой 3D-модели</h3>
+<p class="ways__descr">Подбери подходящую модель и доработай голову, глаза, тело и аксессуары. Подгони скелет и собери персонажа в Unreal Engine.</p>
+<p class="ways__descr">Этот маршрут подойдёт, если у тебя уже есть свой герой или исходная модель для стилизации.</p>
+</div>
+<a aria-label="Посмотреть иллюстрацию модели с контроллерами мимики" class="ways__bottom-right" data-course-dialog="model" href="./assets/course/art/route-model.webp">
+<picture>
+<img alt="" class="ways__img" decoding="async" height="640" loading="lazy" src="./assets/course/art/route-model.webp" width="960"/>
+</picture>
+<span class="ways__play ways__play--2 play">
+<span class="play__circle-1"></span>
+<span class="play__circle-2"></span>
+<span class="play__light-1"></span>
+<span class="play__light-2"></span>
+<span class="play__btn">
+<svg class="play__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#play" xlink:href="./assets/pages/12.cinematic/icons.svg#play"></use>
+</svg>
+</span>
+</span>
+</a>
+</div>
+</section>
+<section aria-labelledby="salary-title" class="salary-wrapper" id="salary">
+<div class="salary">
+<picture aria-hidden="true" class="salary__light">
+<img alt="" class="salary__light-img" height="318" loading="lazy" src="./assets/pages/12.cinematic/salary-light.svg" width="704"/>
+</picture>
+<div class="salary__base blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<div class="salary__top">
+<div class="salary__title">
+<img alt="" class="salary__coins" height="94" loading="lazy" src="./assets/pages/12.cinematic/salary-coins.svg" width="112"/>
+<h2 class="salary__title-text" id="salary-title">Зарплаты художников по персонажам</h2>
+</div>
+<div class="salary__price">
+<div class="salary__price-top">
+<img alt="" class="salary__money" height="24" loading="lazy" src="./assets/pages/12.cinematic/salary-money.svg" width="70"/>
+<p class="salary__price-title">Удалённая работа</p>
+</div>
+<p class="salary__price-descr">Россия · в месяц · 2025–2026<br/><a class="avatar-salary-source" href="https://career.habr.com/professions/hudozhnik-po-personazham">Хабр Карьера</a></p>
+</div>
+</div>
+<div class="salary__lvl">
+<div class="salary__lvl-item"><p class="salary__lvl-title">Junior</p><p class="salary__lvl-price">50–85 тыс. ₽</p></div>
+<div class="salary__lvl-item"><p class="salary__lvl-title">Middle</p><p class="salary__lvl-price">90–150 тыс. ₽</p></div>
+<div class="salary__lvl-item"><p class="salary__lvl-title">Senior</p><p class="salary__lvl-price">150–240 тыс. ₽</p></div>
+<picture aria-hidden="true" class="salary__loader">
+<source media="(max-width: 735.98px)" srcset="./assets/pages/12.cinematic/salary-loader-lg.svg" type="image/svg+xml"/>
+<source media="(max-width: 1159.98px)" srcset="./assets/pages/12.cinematic/salary-loader-xl.svg" type="image/svg+xml"/>
+<img alt="" class="salary__loader-img" height="52" loading="lazy" src="./assets/pages/12.cinematic/salary-loader.svg" width="1048"/>
+</picture>
+</div>
+</div>
+</div>
+</section>
+<section class="authors" id="authors">
+<picture aria-hidden="true" class="authors__road is-visible">
+<source media="(max-width: 735.98px)" srcset="./assets/pages/12.cinematic/authors-road-lg.svg" type="image/svg+xml"/>
+<source media="(max-width: 1159.98px)" srcset="./assets/pages/12.cinematic/authors-road-xl.svg" type="image/svg+xml"/>
+<img alt="" class="authors__road-img" height="1232" src="./assets/pages/12.cinematic/authors-road.svg" width="64"/>
+</picture>
+<div class="authors__left">
+<div class="benefit-tag">Знакомьтесь</div>
+<h2 class="authors__title">Автор курса</h2>
+</div>
+<div class="authors__swiper">
+<div class="team blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<div class="team__top">
+<h3 class="team__name">Джон Кормилицын</h3>
+<p class="team__descr">Соавтор курса и основатель <span class="team__descr-span">JCenterS</span></p>
+</div>
+<div class="team__image-box">
+<picture aria-hidden="true" class="team__light">
+<source media="(max-width: 735.98px)" srcset="./assets/pages/12.cinematic/team-light-lg.svg" type="image/svg+xml"/>
+<img alt="" class="team__light-img" height="600" src="./assets/pages/12.cinematic/team-light.svg" width="424"/>
+</picture>
+<picture class="team__pic">
+<img alt="Джон Кормилицын" class="team__img" decoding="async" height="576" loading="lazy" src="./assets/course/art/john-portrait.webp" width="400"/>
+</picture>
+</div>
+</div>
+</div>
+</section>
+<section class="intro" id="showreel" data-trailer-src="">
+<picture aria-hidden="true" class="intro__showreel">
+<img alt="" class="intro__showreel-img" decoding="async" height="934" loading="lazy" src="./assets/pages/12.cinematic/showreel.webp" width="1346"/>
+</picture>
+<div class="intro__card trailer blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<a class="intro__inner" data-course-dialog="trailer" href="#course-dialog">
+<img alt="" class="intro__bg-img" decoding="async" height="576" loading="lazy" src="./assets/course/art/trailer.webp" width="1024"/>
+<h2 class="intro__title">Трейлер курса</h2>
+<span class="intro__play play">
+<span class="play__circle-1"></span>
+<span class="play__circle-2"></span>
+<span class="play__light-1"></span>
+<span class="play__light-2"></span>
+<span class="play__btn">
+<svg class="play__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#play" xlink:href="./assets/pages/12.cinematic/icons.svg#play"></use>
+</svg>
+</span>
+</span>
+</a>
+</div>
+<picture aria-hidden="true" class="intro__road js-road is-visible">
+<img alt="" class="intro__road-img" height="30" src="./assets/pages/12.cinematic/intro-road.svg" width="212"/>
+</picture>
+</section>
+<section class="orientation" id="orientation">
+<div class="orientation__tag">
+<div class="benefit-tag">Ориентированность</div>
+</div>
+<h2 class="orientation__title">Кому подойдёт обучение</h2>
+<ul class="orientation__btns">
+<li class="orientation__btns-item">
+<a class="orientation__default-btn default-btn js-scroll-to" href="#packets">
+<svg class="default-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#package-check" xlink:href="./assets/pages/12.cinematic/icons.svg#package-check"></use>
+</svg>
+<span class="default-btn__text">Записаться на курс</span>
+</a>
+</li>
+</ul>
+<div class="orientation__cards">
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title"><span class="benefit-card__title-span">Начинающим 3D-художникам</span> <span class="benefit-card__title-copy">Хочешь собрать первого персонажа для Unreal Engine? Начнёшь с основных понятий и пройдёшь этапы на одном проекте.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/audience-beginner.png" width="720"/>
+</picture>
+</div>
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title benefit-card__title--center"><span class="benefit-card__title-span">3D-художникам и скульпторам</span> <span class="benefit-card__title-copy">Если уже моделируешь персонажей, научишься переносить свою геометрию на MetaHuman и доводить её до рига и рендера.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/audience-sculpt.png" width="720"/>
+</picture>
+</div>
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title benefit-card__title--center"><span class="benefit-card__title-span">Аниматорам и риггерам</span> <span class="benefit-card__title-copy">Разберёшь корректирующие блендшейпы, скиннинг одежды, перенос движения и работу со скелетом MetaHuman.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/audience-rig.png" width="720"/>
+</picture>
+</div>
+<div class="orientation__card benefit-card blur js-blur">
+<div class="blur__circle js-blur-circle"></div>
+<p class="benefit-card__title"><span class="benefit-card__title-span">Синематик-артистам</span> <span class="benefit-card__title-copy">Соберёшь своего героя для кадра и подготовишь материалы, волосы, свет и камеру под крупный план.</span></p>
+<picture class="benefit-card__pic">
+<img alt="" class="benefit-card__img" decoding="async" height="480" loading="lazy" src="./assets/course/art/audience-cinematic.png" width="720"/>
+</picture>
+</div>
+<picture aria-hidden="true" class="orientation__mark">
+<img alt="" class="orientation__mark-img" decoding="async" height="512" loading="lazy" src="./assets/course/art/spray-scan.webp" width="512"/>
+</picture>
+</div>
+</section>
+<section class="study" id="study">
+<div class="study__tag">
+<div class="benefit-tag">Ваш путь</div>
+</div>
+<h2 class="study__title">План обучения</h2>
+<div class="study__bottom">
+<div class="study__bottom-left">
+<div class="study__swiper swiper js-study-swiper">
+<div class="swiper-wrapper">
+<div class="study__slide swiper-slide">
+<div class="study__slide-top">
+<picture class="study__slide-pic avatar-study-image">
+<img alt="Серая модель персонажа с полигональной сеткой на лице" class="study__slide-img" decoding="async" height="484" loading="lazy" src="./assets/course/art/stage-geometry.webp" width="896"/>
+</picture>
+</div>
+</div>
+<div class="study__slide swiper-slide" hidden="">
+<div class="study__slide-top">
+<picture class="study__slide-pic avatar-study-image">
+<img alt="На одном лице показаны серая заготовка и вариант с текстурами кожи и волос" class="study__slide-img" decoding="async" height="484" loading="lazy" src="./assets/course/art/stage-materials.webp" width="896"/>
+</picture>
+</div>
+</div>
+<div class="study__slide swiper-slide" hidden="">
+<div class="study__slide-top">
+<picture class="study__slide-pic avatar-study-image">
+<img alt="Финальный портрет персонажа с фиолетовым контровым светом" class="study__slide-img" decoding="async" height="484" loading="lazy" src="./assets/course/art/stage-render.webp" width="896"/>
+</picture>
+</div>
+</div>
+<div class="study__slide swiper-slide" hidden="">
+<div class="study__slide-top">
+<picture class="study__slide-pic avatar-study-image">
+<img alt="Готовая модель персонажа с контроллерами брови и уголка рта" class="study__slide-img" decoding="async" height="484" loading="lazy" src="./assets/course/art/stage-ready-model.webp" width="896"/>
+</picture>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="study__bottom-right">
+<div class="study__card js-study-card is-active">
+<div class="study__card-circle"></div>
+<button class="study__card-top js-study-card-top" type="button">
+<span class="study__card-title">Скан и геометрия</span>
+<span class="study__card-arrow"></span>
+</button>
+<div class="study__card-hidden js-study-card-hidden" id="stage-1"><div class="study__item"><p class="study__item-title">Введение</p><ul class="study__item-list"><li class="study__item-item">— Как устроено обучение</li><li class="study__item-item">— Общий пайплайн курса и подготовка материалов для портфолио</li><li class="study__item-item">— Термины, которые встретятся в уроках</li></ul></div><div class="study__item"><p class="study__item-title">Фотограмметрия и подготовка модели</p><ul class="study__item-list"><li class="study__item-item">— Подготовка человека, камеры и света к съёмке</li><li class="study__item-item">— Анатомия и пропорции лица</li><li class="study__item-item">— Знакомство с MetaHuman и его компонентами</li><li class="study__item-item">— Установка RealityCapture</li><li class="study__item-item">— Обработка фотографий и создание 3D-скана</li><li class="study__item-item">— Черновой персонаж в MetaHuman Creator</li><li class="study__item-item">— Практика — снять и собрать свой скан</li></ul></div><div class="study__item"><p class="study__item-title">Wrap и Mesh to MetaHuman</p><ul class="study__item-list"><li class="study__item-item">— Установка Wrap и порядок работы</li><li class="study__item-item">— Экспорт сетки головы MetaHuman из Maya</li><li class="study__item-item">— Подгонка сетки по скану и проекция текстур</li><li class="study__item-item">— Сборка через Mesh to MetaHuman</li><li class="study__item-item">— Практика — ретопология головы в Wrap</li></ul></div></div>
+</div>
+<div class="study__card js-study-card">
+<div class="study__card-circle"></div>
+<button class="study__card-top js-study-card-top" type="button">
+<span class="study__card-title">Текстуры, риг и волосы</span>
+<span class="study__card-arrow"></span>
+</button>
+<div class="study__card-hidden js-study-card-hidden" hidden="" id="stage-2"><div class="study__item"><p class="study__item-title">Материалы кожи</p><ul class="study__item-list"><li class="study__item-item">— Бонусные материалы для работы со сканами</li><li class="study__item-item">— Теория текстур и материалов</li><li class="study__item-item">— Base Color и сведение текстур скана и MetaHuman</li><li class="study__item-item">— Normal Map, ZBrush и Substance 3D Painter</li><li class="study__item-item">— Cavity Map</li><li class="study__item-item">— Roughness Map в Substance 3D Painter</li><li class="study__item-item">— Согласование текстур головы и тела</li><li class="study__item-item">— Практика — свой набор текстур</li></ul></div><div class="study__item"><p class="study__item-title">Риг MetaHuman в Maya</p><ul class="study__item-list"><li class="study__item-item">— Порядок работы в Maya</li><li class="study__item-item">— Основной блендшейп головы</li><li class="study__item-item">— Бонусные заготовки для практики</li><li class="study__item-item">— Корректирующие блендшейпы для мимики</li><li class="study__item-item">— Скиннинг одежды и правка весов</li><li class="study__item-item">— Подготовка костей и геометрии к экспорту</li><li class="study__item-item">— Практика — сборка модели и тест деформаций</li></ul></div><div class="study__item"><p class="study__item-title">Волосы и груминг в XGen</p><ul class="study__item-list"><li class="study__item-item">— Введение в XGen и работа с референсами</li><li class="study__item-item">— Бонусные сцены с примерами груминга</li><li class="study__item-item">— Основные инструменты XGen</li><li class="study__item-item">— Маски, форма причёски и модификаторы</li><li class="study__item-item">— Создание шерсти</li><li class="study__item-item">— Экспорт грума из Maya, импорт и симуляция в Unreal Engine</li><li class="study__item-item">— Причёска реального человека по фотографиям</li><li class="study__item-item">— Практика — причёска, брови и ресницы</li></ul></div></div>
+</div>
+<div class="study__card js-study-card">
+<div class="study__card-circle"></div>
+<button class="study__card-top js-study-card-top" type="button">
+<span class="study__card-title">Сборка, рендер и анимация</span>
+<span class="study__card-arrow"></span>
+</button>
+<div class="study__card-hidden js-study-card-hidden" hidden="" id="stage-3"><div class="study__item"><p class="study__item-title">Персонаж в Unreal Engine</p><ul class="study__item-list"><li class="study__item-item">— Импорт блендшейпов и одежды</li><li class="study__item-item">— Подключение своих текстур к шейдеру MetaHuman</li><li class="study__item-item">— Редактирование Master Material</li><li class="study__item-item">— Подповерхностное рассеивание, материалы глаз и зубов</li><li class="study__item-item">— Импорт и подключение волос</li><li class="study__item-item">— Свет и рендер статической сцены</li><li class="study__item-item">— Камера и анимация света в Sequencer</li><li class="study__item-item">— Настройки рендера и монтаж секвенции</li><li class="study__item-item">— Практика — статический кадр и сцена с движением камеры и света</li></ul></div><div class="study__item"><p class="study__item-title">Анимация и ткань</p><ul class="study__item-list"><li class="study__item-item">— Ретаргет готовой анимации</li><li class="study__item-item">— Работа с анимацией в Unreal Engine</li><li class="study__item-item">— MetaHuman Animator</li><li class="study__item-item">— Обмен персонажем между Unreal Engine и Marvelous Designer</li><li class="study__item-item">— Бонус — проекты и набор движений для ретаргета</li><li class="study__item-item">— Практика — короткая анимация и симуляция одежды</li></ul></div></div>
+</div>
+<div class="study__card js-study-card">
+<div class="study__card-circle"></div>
+<button class="study__card-top js-study-card-top" type="button">
+<span class="study__card-title">Готовая модель и дополнительные материалы</span>
+<span class="study__card-arrow"></span>
+</button>
+<div class="study__card-hidden js-study-card-hidden" hidden="" id="stage-4"><div class="study__item"><p class="study__item-title">MetaHuman из готовой 3D-модели</p><ul class="study__item-list"><li class="study__item-item">— Введение в дополнительный маршрут</li><li class="study__item-item">— Базовые инструменты Maya</li><li class="study__item-item">— Выбор подходящей исходной модели</li><li class="study__item-item">— Бонусные заготовки для практики</li><li class="study__item-item">— Обработка головы через Mesh to MetaHuman</li><li class="study__item-item">— Доработка геометрии в ZBrush</li><li class="study__item-item">— Проекция текстур в Maya</li><li class="study__item-item">— Глаза и корректирующие блендшейпы</li><li class="study__item-item">— Подгонка скелета и привязка нового тела</li><li class="study__item-item">— Волосы, одежда и дополнительные элементы</li><li class="study__item-item">— Отдельный риг для аксессуаров</li><li class="study__item-item">— Финальная коррекция глаз и мимики</li><li class="study__item-item">— Экспорт и сборка в Unreal Engine</li><li class="study__item-item">— Практика — свой MetaHuman из 3D-модели</li></ul></div><div class="study__item"><p class="study__item-title">Запись стрима</p><ul class="study__item-list"><li class="study__item-item">— Установка MetaPipe</li></ul></div></div>
+</div>
+</div>
+</div>
+</section>
+<div class="counter blur js-blur" id="counter">
+<div class="blur__circle js-blur-circle"></div>
+<div class="counter__inner">
+<div class="counter__col">
+<p class="counter__title">54</p>
+<div class="counter__item">
+<img alt="" class="counter__svg" height="20" src="./assets/pages/12.cinematic/counter-briefcase.svg" width="20"/>
+<p class="counter__descr">урока</p>
+</div>
+</div>
+<div class="counter__col">
+<p class="counter__title">8</p>
+<div class="counter__item">
+<img alt="" class="counter__svg" height="20" src="./assets/pages/12.cinematic/counter-clock-check.svg" width="20"/>
+<p class="counter__descr">практических заданий</p>
+</div>
+</div>
+<div class="counter__col">
+<p class="counter__title">2</p>
+<div class="counter__item">
+<img alt="" class="counter__svg" height="20" src="./assets/pages/12.cinematic/counter-dataflow.svg" width="20"/>
+<p class="counter__descr">маршрута создания персонажа</p>
+</div>
+</div>
+</div>
+</div>
+<section class="packets" id="packets">
+<div class="packets__tag">
+<div class="benefit-tag">Запись на курс</div>
+</div>
+<h2 class="packets__title">Тариф обучения</h2>
+<div class="packets__plans">
+<div class="packets__plan plan blur js-blur js-plan">
+<div class="blur__circle js-blur-circle"></div>
+<h3 class="plan__title js-plan-name">С разбега в Аватара</h3>
+<p class="plan__price"><span class="js-plan-price">от 3 048</span> <span class="plan__price-unit">₽/мес</span></p>
+<p class="plan__descr rass">В рассрочку на 10 месяцев или 24 990 ₽ разово</p>
+<p class="plan__descr">В тариф входят</p>
+<ul class="plan__list">
+<li class="plan__item"><img alt="" class="plan__point" height="14" src="./assets/pages/12.cinematic/point.svg" width="14"/>Записи уроков</li>
+<li class="plan__item"><img alt="" class="plan__point" height="14" src="./assets/pages/12.cinematic/point.svg" width="14"/>Восемь практических заданий по созданию персонажа</li>
+<li class="plan__item"><img alt="" class="plan__point" height="14" src="./assets/pages/12.cinematic/point.svg" width="14"/>Два маршрута: по фотоскану и из готовой 3D-модели</li>
+<li class="plan__item"><img alt="" class="plan__point" height="14" src="./assets/pages/12.cinematic/point.svg" width="14"/>Примеры, сцены и файлы для практики</li>
+</ul>
+<a class="plan__btn default-btn" aria-haspopup="dialog" data-payment-mobile="https://jcenters-klass.com/pl/lite/widget/widget?id=1692629" href="https://jcenters-klass.com/pl/lite/widget/widget?id=1203682">
+<svg class="default-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#package-check" xlink:href="./assets/pages/12.cinematic/icons.svg#package-check"></use>
+</svg>
+<span class="default-btn__text">Записаться на курс</span>
+</a>
+</div>
+</div>
+</section>
+<div class="consulting blur js-blur" id="consulting">
+<div class="blur__circle js-blur-circle"></div>
+<picture aria-hidden="true" class="consulting__pic">
+<img alt="" class="consulting__img" height="708" src="./assets/pages/12.cinematic/consulting-light.svg" width="388"/>
+</picture>
+<img alt="" class="consulting__illustration" decoding="async" height="768" loading="lazy" src="./assets/course/art/consulting.png" width="768"/>
+<div class="consulting__inner">
+<p class="consulting__title">Хочешь понять, подойдёт ли тебе <span class="consulting__title-span">курс?</span></p>
+<a class="consulting__btn default-btn" data-form-id="free_consultation" data-form-location="popup_block" href="https://jcenters-courses.ru/contacts">
+<span class="default-btn__text">Задать вопрос</span>
+</a>
+<p class="consulting__descr"><a class="consulting__descr-span" href="https://t.me/PetrovichArt01">Напиши нам</a>, какого персонажа хочешь собрать. Подскажем, с чего начать.</p>
+</div>
+</div>
+<section class="update" id="update"><picture aria-hidden="true" class="update__splash">
+<img alt="" class="update__splash-img" decoding="async" height="512" loading="lazy" src="./assets/course/art/spray-groom.webp" width="512"/>
+</picture>
+<div class="update__left">
+<picture aria-hidden="true" class="update__update">
+<img alt="" class="update__update-img" decoding="async" height="854" loading="lazy" src="./assets/course/art/materials.png" width="640"/>
+</picture>
+</div>
+<div class="update__right">
+<div class="benefit-tag">Учебные файлы</div>
+<h2 class="update__title">Материалы<br/> к урокам</h2>
+<div class="update__swiper swiper js-update-swiper">
+<div class="swiper-wrapper">
+<div class="update__slide swiper-slide">
+<div class="update__slide-top">
+<p class="update__slide-title">Файлы для практики</p>
+</div>
+<ul class="update__slide-list"><li class="update__slide-item"><p class="update__slide-text">Примеры сканов, карты и кисти для работы с деталями.</p></li><li class="update__slide-item"><p class="update__slide-text">Сцены с примерами волос и шерсти в XGen.</p></li><li class="update__slide-item"><p class="update__slide-text">Проекты с готовыми настройками ретаргета и набор движений.</p></li><li class="update__slide-item"><p class="update__slide-text">Примеры оформления практических заданий.</p></li></ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="faq" id="faq">
+<picture aria-hidden="true" class="avatar-faq-marker">
+<img alt="" decoding="async" height="512" loading="lazy" src="./assets/course/art/spray-topology.webp" width="512"/>
+</picture>
+<div class="faq__left">
+<div class="benefit-tag">FAQ</div>
+<h2 class="faq__title">Частые вопросы</h2>
+</div>
+<div class="faq__right">
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Что я сделаю к концу курса?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-1"><p>Соберёшь MetaHuman с собственными текстурами, волосами и одеждой. В заданиях предусмотрены финальный рендер в Unreal Engine и короткая анимация персонажа.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Обязательно ли сканировать себя?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-2"><p>Можно снять себя или другого человека. Есть отдельный маршрут по готовой 3D-модели, где съёмка не нужна.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Нужна ли студия или специальный сканер?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-3"><p>В главе по фотограмметрии разбираем съёмку с мягким светом на iPhone или зеркальную камеру и сборку скана из серии фотографий.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Какие программы используются?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-4"><p>Unreal Engine 5 и MetaHuman, RealityCapture, Wrap, Maya с XGen, ZBrush, Photoshop, Substance 3D Painter и Marvelous Designer. Набор зависит от этапа и выбранного маршрута.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Подойдёт ли курс новичку?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-5"><p>Есть вводные уроки, словарь терминов и разбор основных операций. Если это твой первый проект, подскажем, с чего начать.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Как устроена практика?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-6"><p>Внутри глав есть небольшие упражнения. Оформляешь результат в проектном задании: например скан, набор текстур, тест рига, причёску, рендер или анимацию.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Можно ли смотреть уроки в своё время?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-7"><p>Уроки в записи, их можно смотреть в удобное время. Напиши нам, если хочешь уточнить срок доступа и формат обратной связи.</p></div>
+</div>
+<div class="faq-card js-faq-card">
+<button aria-expanded="false" class="faq-card__top js-faq-card-top" type="button">
+<span class="faq-card__title">Как оплатить курс?</span>
+<span class="faq-card__arrow arrow"></span>
+</button>
+<div class="faq-card__bottom js-faq-card-bottom" hidden="" id="faq-answer-8"><p>Нажми «Записаться на курс» в блоке «Тариф обучения» и выбери полную оплату или рассрочку.</p></div>
+</div>
+</div>
+</section>
+<div class="ticker js-marquee" id="ticker" role="navigation" aria-label="Больше о JCenterS">
+<div class="ticker__list js-marquee-list">
+<a class="ticker__link" data-form-id="job_openings" data-form-location="popup_buton" href="https://jcenters-courses.ru/vacancy">Стать куратором</a>
+<a class="ticker__link js-scroll-to" href="#authors">Познакомиться с командой</a>
+<a class="ticker__link js-scroll-to" href="#packets">Присоединиться к комьюнити</a>
+</div>
+</div>
+<section class="cta" id="cta">
+<img alt="" class="cta__doors" decoding="async" height="440" loading="lazy" src="./assets/pages/12.cinematic/cta-doors.svg" width="474"/>
+<h2 class="cta__title">Собери своего аватара</h2>
+<p class="cta__descr">От скана или 3D-модели до персонажа в Unreal Engine.</p>
+<ul class="cta__btns">
+<li class="cta__btns-item">
+<a class="cta__default-btn default-btn js-scroll-to" href="#packets">
+<svg class="default-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#package-check" xlink:href="./assets/pages/12.cinematic/icons.svg#package-check"></use>
+</svg>
+<span class="default-btn__text">Записаться на курс</span>
+</a>
+</li>
+<li class="cta__btns-item">
+<a class="cta__default-btn default-btn default-btn--secondary" data-course-dialog="trailer" href="#showreel">
+<svg class="default-btn__svg" height="20" width="20">
+<use href="./assets/pages/12.cinematic/icons.svg#play-circle" xlink:href="./assets/pages/12.cinematic/icons.svg#play-circle"></use>
+</svg>
+<span class="default-btn__text">Смотреть трейлер</span>
+</a>
+</li>
+</ul>
+</section>
+</div>
+</main>
+<footer class="footer">
+<div class="footer__top">
+<div class="footer__wrapper wrapper">
+<section class="footer__col-1">
+<a class="footer__logo" href="https://jcenters-courses.ru/" title="Главная">
+<img alt="JCenterS" class="footer__logo-img" height="24" loading="lazy" src="./assets/themes/jcenters-clone/images/logo.svg" width="148"/>
+</a>
+<ul class="footer__socials">
+<li class="footer__socials-item">
+<a class="social" href="https://www.youtube.com/channel/UCt2FcwjZRbhzx3_a7pju58w" rel="noopener noreferrer" target="_blank" title="Youtube">
+<svg class="social__icon" height="36" width="36">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-13"></use>
+</svg>
+</a>
+</li>
+<li class="footer__socials-item">
+<a class="social" href="https://vk.com/jcenters" rel="noopener noreferrer" target="_blank" title="ВКонтакте">
+<svg class="social__icon" height="36" width="36">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-14"></use>
+</svg>
+</a>
+</li>
+<li class="footer__socials-item">
+<a class="social" href="https://www.instagram.com/jcenters.ru/" rel="noopener noreferrer" target="_blank" title="Instagram">
+<svg class="social__icon" height="36" width="36">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-15"></use>
+</svg>
+</a>
+</li>
+<li class="footer__socials-item">
+<a class="social" href="https://t.me/JCenterSCourse" rel="noopener noreferrer" target="_blank" title="Telegram">
+<svg class="social__icon" height="36" width="36">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-16"></use>
+</svg>
+</a>
+</li>
+</ul>
+</section>
+<section class="footer__col-2 footer__wrapper wrapper">
+<nav>
+<ul class="footer__list">
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/courses">Все курсы</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/community">Сообщество JCenterS</a></li>
+<li class="footer__item">
+<a class="link-icon link-icon--red" href="https://jcenters-courses.ru/sales">
+<span>Акции и скидки</span>
+<svg class="link-icon__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-17"></use>
+</svg>
+</a>
+</li>
+<li class="footer__item">
+<a class="link-icon link-icon--green" href="https://jcenters-courses.ru/contacts">
+<span>Сотрудничество</span>
+<svg class="link-icon__icon" height="18" width="18">
+<use href="./assets/themes/jcenters-clone/images/icons.svg#icon-18"></use>
+</svg>
+</a>
+</li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/free-courses">Бесплатные материалы</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/vacancy">Вакансии</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/students">Работы учеников</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/reviews">Отзывы</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/about-us">О нас</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/blog">Форум</a></li>
+<li class="footer__item"><a class="link-icon" href="https://jcenters-courses.ru/contacts">Контакты</a></li>
+</ul>
+</nav>
+</section>
+<section class="footer__col-3 footer__wrapper wrapper">
+<div>
+<div>
+<ul class="footer__contacts">
+<li class="footer__contacts-item"><a class="link-2" href="tel:+79994536237"><span>+7(999)453-62-37</span></a></li>
+<li class="footer__contacts-item"><a class="link-2" href="mailto:info@jcenters-courses.com"><span>info@jcenters-courses.com</span></a></li>
+</ul>
+<p class="footer__text body-sm-rg">ООО «ДЖЭЙЦЕНТЕРС»<br/>Красноярский край, г. Красноярск<br/>ул. Маерчака, д. 18, оф. 405/2, помещ. 8<br/>ОГРН 1242400024767<br/>ИНН 2460127049</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="footer__bottom">
+<div class="footer__wrapper wrapper">
+<ul class="footer__links">
+<li class="footer__links-item"><a class="link-3" href="https://jcenters-klass.com/oferta" rel="noopener noreferrer" target="_blank">Публичная оферта</a></li>
+<li class="footer__links-item"><a class="link-3" href="https://jcenters-klass.com/privacy" rel="noopener noreferrer" target="_blank">Политика конфиденциальности</a></li>
+<li class="footer__links-item"><a class="link-3" href="https://jcenters-courses.ru/politica-vozvrata">Политика возврата</a></li>
+<li class="footer__links-item"><a class="link-3" href="https://jcenters-courses.ru/pravila-oplati">Правила оплаты</a></li>
+<li class="footer__links-item"><a class="link-3" href="https://jcenters-courses.ru/sitemap">Карта сайта</a></li>
+</ul>
+<p class="footer__copyright body-sm-rg">© JCenterS, 2024</p>
+</div>
+</div>
+</footer>
+<dialog aria-labelledby="course-dialog-title" class="avatar-dialog" id="course-dialog">
+<div class="avatar-dialog-card">
+<button aria-label="Закрыть" class="avatar-dialog-close" type="button">×</button>
+<h2 id="course-dialog-title"></h2>
+<img alt="" hidden=""/>
+<p></p>
+</div>
+</dialog>
+<div aria-labelledby="avatar-payment-title" class="popup popup--lg popup--cinematic-payment" id="avatar-payment">
+<div class="popup__wrapper popup__wrapper--cinematic-payment">
+<img alt="" class="popup__img popup__img--cinematic-payment" height="432" src="./assets/themes/jcenters-clone/images/modal-door.svg" width="448"/>
+<div class="popup__inner popup__inner--cinematic-payment">
+<h2 class="popup__title" id="avatar-payment-title">С разбега в Аватара</h2>
+<p class="popup__descr">Заполни форму, чтобы перейти к оплате.</p>
+<div class="popup-widget popup-widget--cinematic-payment">
+<iframe class="popup-widget__iframe popup-widget__iframe--cinematic-payment" height="640" loading="lazy" name="avatarPaymentWidgetFrame" referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation" scrolling="no" src="https://jcenters-klass.com/pl/lite/widget/widget?id=1203682" title="Оплата курса «С разбега в Аватара»"></iframe>
+</div>
+</div>
+</div>
+</div>
+<template id="school-contact-template">
+<div aria-labelledby="school-contact-title" class="popup popup--lg" id="school-contact-dialog">
+<div class="popup__wrapper">
+<img alt="" class="popup__img" height="432" loading="lazy" src="./assets/themes/jcenters-clone/images/img-1.png" width="448"/>
+<div class="popup__inner">
+<div class="popup__title" id="school-contact-title">Связаться с нами</div>
+<div class="popup__descr">Заполните форму и мы свяжемся с вами</div>
+<form action="/submit-lead.php" class="popup__form" method="post">
+<div class="popup__controls">
+<p>
+<label class="popup__control popup__control--col control"><span class="control__label">Имя</span><input autocomplete="name" class="control__input" name="name" placeholder="Ваше имя" required="" type="text"/></label>
+<label class="popup__control popup__control--col control"><span class="control__label">Телефон</span><input autocomplete="tel" class="control__input" name="phone" placeholder="Ваш телефон" type="tel"/></label>
+<label class="popup__control popup__control--col control"><span class="control__label">Ник телеграма</span><input class="control__input" name="nickname" placeholder="Ваш ник" type="text"/></label>
+<label class="popup__control popup__control--col control"><span class="control__label">Email</span><input autocomplete="email" class="control__input" name="email" placeholder="Ваш email" type="email"/></label>
+<input name="jcs_lead_form" type="hidden" value="1"/>
+<input name="jcs_form_nonce" type="hidden" value="">
+<input name="jcs_form_started_at" type="hidden" value=""/>
+<input name="form_id" type="hidden" value="Callback"/>
+<input name="form_location" type="hidden" value="header"/>
+<input name="page_url" type="hidden" value=""/>
+<input aria-hidden="true" autocomplete="off" name="website" style="visibility:hidden;position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);" tabindex="-1" type="text" value=""/>
+</p>
+</div>
+<div class="popup__text body-sm-rg"><p>Отправляя форму, вы соглашаетесь на обработку персональных данных</p><a href="https://jcenters-klass.com/privacy">Политика конфиденциальности</a></div>
+<p><button class="popup__btn btn-icon" type="submit"><svg class="btn-icon__icon" height="18" width="18"><use href="./assets/themes/jcenters-clone/images/icons.svg#icon-3"></use></svg><span>Отправить письмо</span></button></p>
+<p class="avatar-lead-status" hidden="" role="status"></p><a class="avatar-lead-fallback" hidden="" href="https://jcenters-courses.ru/contacts">Открыть контакты школы</a></form>
+</div>
+</div>
+</div>
+</template>
+<section aria-describedby="site-consent-description" aria-labelledby="site-consent-title" class="site-consent" data-site-consent="" hidden="" role="region">
+<div class="site-consent__panel">
+<form class="site-consent__form" data-site-consent-form="">
+<h2 class="site-consent__title" id="site-consent-title">Используем cookie и обрабатываем данные</h2>
+<p class="site-consent__text" id="site-consent-description">
+                Мы используем cookie и технические данные для работы сайта, аналитики, безопасности и улучшения сервиса. Нажимая «Принять», вы подтверждаете согласие с условиями обработки данных и ознакомление с
+                <a class="site-consent__link" data-site-consent-privacy="" href="https://jcenters-klass.com/privacy">Политикой обработки персональных данных</a>.
+            </p>
+<div class="site-consent__checks">
+<label class="site-consent__check">
+<input checked="" class="site-consent__checkbox" data-site-consent-required="" name="personal_data" type="checkbox"/>
+<span class="site-consent__check-text">Я даю согласие ООО «ДЖЭЙЦЕНТЕРС» на обработку моих персональных данных в целях обработки заявки, связи со мной, заключения и исполнения договора, предоставления доступа к образовательным и/или консультационным услугам, использования личного кабинета, а также подтверждаю ознакомление с Политикой в отношении обработки персональных данных.</span>
+</label>
+<label class="site-consent__check">
+<input checked="" class="site-consent__checkbox" data-site-consent-marketing="" name="marketing" type="checkbox"/>
+<span class="site-consent__check-text">Я даю согласие ООО «ДЖЭЙЦЕНТЕРС» на получение информационных и рекламных сообщений по указанным мной контактам. Я понимаю, что могу отказаться от рассылки в любой момент.</span>
+</label>
+</div>
+<div class="site-consent__actions">
+<button class="site-consent__button" data-site-consent-submit="" type="submit">Принять</button>
+</div>
+</form>
+</div>
+</section>
+<script src="./assets/themes/jcenters-clone/js/fancybox.min.js"></script>
+<script src="./assets/themes/jcenters-clone/js/swiper-bundle.min.js"></script>
+</body>
+</html>
+

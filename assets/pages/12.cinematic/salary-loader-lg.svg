@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 53 225">
+    <g filter="url(#a)">
+        <path fill="url(#b)"
+            d="m26.5 123.797-5.6531-97.6039c-.1882-3.2506 2.397-5.99 5.6531-5.99 3.256 0 5.8413 2.7394 5.6531 5.99L26.5 123.797Z" />
+    </g>
+    <g filter="url(#c)">
+        <path fill="url(#d)"
+            d="m26.5 123.797-5.6531-97.6039c-.1882-3.2506 2.397-5.99 5.6531-5.99 3.256 0 5.8413 2.7394 5.6531 5.99L26.5 123.797Z" />
+    </g>
+    <rect width="204" height="6" x="23.5" y="225" fill="url(#e)" rx="3"
+        transform="rotate(-90 23.5 225)" />
+    <path fill="#FFF0AB"
+        d="M33.1733 39.7071c.4356-.3905.4356-1.0237 0-1.4142L29.5 35v8l3.6733-3.2929Z" />
+    <path fill="#CDAA6E" d="M33.1733 123.707c.4356-.39.4356-1.024 0-1.414L29.5 119v8l3.6733-3.293Z" />
+    <path fill="#8464C9" d="M33.1733 207.707c.4356-.39.4356-1.024 0-1.414L29.5 203v8l3.6733-3.293Z" />
+    <defs>
+        <linearGradient id="b" x1="26.4983" x2="26.4983" y1="123.797" y2="20.2031"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-color="#6D4FCE" stop-opacity="0" />
+            <stop offset="1" stop-color="#FFD92F" />
+        </linearGradient>
+        <linearGradient id="d" x1="26.4983" x2="26.4983" y1="123.797" y2="20.2031"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-color="#6D4FCE" stop-opacity="0" />
+            <stop offset="1" stop-color="#FFD92F" />
+        </linearGradient>
+        <linearGradient id="e" x1="23.5" x2="227.5" y1="227.999" y2="227.999"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-color="#7657DA" />
+            <stop offset=".78993" stop-color="#FFD92F" />
+            <stop offset="1" stop-color="#fff" />
+        </linearGradient>
+        <filter id="a" width="51.3281" height="143.594" x=".835938" y=".203125"
+            color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+            <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+            <feGaussianBlur result="effect1_foregroundBlur_10539_29289" stdDeviation="10" />
+        </filter>
+        <filter id="c" width="51.3281" height="143.594" x=".835938" y=".203125"
+            color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+            <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+            <feGaussianBlur result="effect1_foregroundBlur_10539_29289" stdDeviation="10" />
+        </filter>
+    </defs>
+</svg>
